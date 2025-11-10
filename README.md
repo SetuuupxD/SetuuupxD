@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Olá! Eu sou o Marcos Pedro
 
-<!--
-**SetuuupxD/SetuuupxD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou iniciante em **programação** e estou aprendendo sobre **desenvolvimento de software**, **segurança da informação** e **redes de computadores**.
 
-Here are some ideas to get you started:
+## 💻 Tecnologias que estou aprendendo
+- Python 🐍  
+- HTML, CSS e JavaScript 🌐  
+- SQL e SQLite 🗄️  
+- Git e GitHub 🧭  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Objetivos
+- Praticar com pequenos projetos
+- Compartilhar meus estudos
+- Evoluir constantemente na área de TI
+
+## 📫 Como me encontrar
+- **Email:** seuemail@exemplo.com  
+- **LinkedIn:** (www.linkedin.com/in/marcospedro-ti)
