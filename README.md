@@ -14,5 +14,5 @@ Sou iniciante em **programação** e estou aprendendo sobre **desenvolvimento de
 - Evoluir constantemente na área de TI
 
 ## 📫 Como me encontrar
-- **Email:** seuemail@exemplo.com  
+- **Email:** marcospedropereira2@gmail.com  
 - **LinkedIn:** (www.linkedin.com/in/marcospedro-ti)
